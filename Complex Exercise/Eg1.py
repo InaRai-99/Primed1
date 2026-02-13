@@ -1,5 +1,3 @@
-# Add two complex numbers
-
 a = 64 + 10j
 b = 78 + 58j
 sum_complex = a + b

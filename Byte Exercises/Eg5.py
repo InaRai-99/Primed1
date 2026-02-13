@@ -1,5 +1,3 @@
-# Convert bytes back to string
-
 b = b"Goodbye"
 decoded = b.decode("utf-8")
 if decoded == "Goodbye":

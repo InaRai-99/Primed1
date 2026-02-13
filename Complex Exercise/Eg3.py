@@ -1,5 +1,3 @@
-# Multiply complex numbers
-
 num1 = 38 + 46j
 num2 = 72 + 58j
 product = num1 * num2

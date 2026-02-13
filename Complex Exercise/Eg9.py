@@ -1,5 +1,3 @@
-# Generate a sequence of complex numbers
-
 count = 1
 z = 80 + 97j
 while count <= 7:

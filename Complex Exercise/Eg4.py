@@ -1,5 +1,3 @@
-# Divide complex numbers
-
 a = 57 + 93j
 b = 42 + 10j
 result = a / b

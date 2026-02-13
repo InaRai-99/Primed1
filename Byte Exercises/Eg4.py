@@ -1,5 +1,3 @@
-# Count specific byte
-
 b = b"Mango"
 count = 0
 for byte in b:

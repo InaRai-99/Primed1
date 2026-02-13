@@ -1,5 +1,3 @@
-# Remove spaces from bytes
-
 data = b"Welcome Home"
 result = b""
 i = 0
